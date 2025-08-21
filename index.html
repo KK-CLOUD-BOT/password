@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+        <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f9;
+        }
+
+        .container {
+          text-align: center;
+          background: #fff;
+          padding: 20px;
+          border-radius: 10px;
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+       h1 {
+           font-size: 24px;
+           margin-bottom: 20px;
+              color: #333;
+        }
+
+    input {
+     width: 100%;
+     padding: 10px;
+     margin-bottom: 15px;
+     border: 1px solid #ccc;
+     border-radius: 6px; 
+     text-align: center;
+}
+
+
+     button {
+      padding: 10px 20px;
+       font-size: 16px;
+         background-color: #007bff;
+         color: white;
+         border: none;
+         border-radius: 6px;
+         cursor: pointer;
+         transition: background-color 0.3s;
+}
+
+     button:hover {
+       background-color: #0056b3;
+}
+ </style
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        <form id="passwordForm">
+            <input type ="text" id="Password"  placeholder="Generate password">
+            <button onclick="generatePassword()">Generate </button>
+
+      <script>
+        function generatePassword() {
+            const length = 12; // password length
+            const charset = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()_+";
+            let password = "";
+
+            for (let i = 0; i < length; i++) {
+                const randomIndex = Math.floor(Math.random() * Characters .length);
+                password += Characters[randomIndex];
+            }
+            document.getElementById("Password").value = password;
+        }
+        </script>
+      
+
+
+</body>
+</html>
